@@ -76,7 +76,7 @@
     <div id="lockBox">
       <h2>Accès restreint</h2>
       <p class="small" style="margin-top:8px">Entrez votre numéro (sans indicatif) pour accéder.</p>
-      <input id="lockPhone" placeholder="Ex : 874527685" aria-label="Numéro d'accès" />
+      <input id="lockPhone" placeholder="Ex : 8745" aria-label="Numéro d'accès" />
       <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
         <button class="btn" onclick="validateLock()">Valider</button>
       </div>
@@ -101,7 +101,7 @@
       <aside>
         <div class="card" id="panelQuick">
           <h3 style="margin:0 0 8px 0">Contrôles</h3>
-          <div class="small" id="accountOwnerLabel">Utilisateur : EL HAJJAJI NADIR</div>
+          <div class="small" id="accountOwnerLabel">Utilisateur : MIRDOUANE FADILI</div>
           <div style="height:10px"></div>
           <button class="btn" onclick="openWithdrawModal()">Demander un retrait</button>
           <div style="height:10px"></div>
@@ -132,7 +132,7 @@
         <div class="card" style="margin-bottom:12px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center">
           <div>
             <div class="small">Bienvenue</div>
-            <div id="welcomeName" style="font-weight:800">EL HAJJAJI NADIR</div>
+            <div id="welcomeName" style="font-weight:800">MIRDOUANE FADILI</div>
           </div>
           <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
             <button class="tab active" id="t_dashboard" onclick="gotoTab('dashboard')">Accueil</button>
@@ -190,16 +190,16 @@
 const REQUIRED_PHONE = '2026'; // numéro obligatoire exact
 const WHATSAPP_NUMBER = '';
 
-const ALLOWED_ACCOUNT = '72023805759';
-const OTHER_ACCOUNT_REF = 'Code établissement 14806 • Guichet 00031';
-const OTHER_CODE = 'Clé RIB 02';
-const IBAN = 'FR7614806000317202380575902';
-const SWIFT = 'AGRIFRPP848';
+const ALLOWED_ACCOUNT = '30919355676';
+const OTHER_ACCOUNT_REF = 'Code établissement 13807 • Guichet 00801';
+const OTHER_CODE = 'Clé RIB 59';
+const IBAN = 'FR76 13807 00801 30919355676 59';
+const SWIFT = 'non disponible';
 const WITHDRAW_DESTINATIONS = [
-  { id:'ca', label:'CR CENTRE LOIRE - M. EL HAJJAJI NADIR', details:`${ALLOWED_ACCOUNT} • IBAN ${IBAN} • BIC ${SWIFT}` }
+  { id:'ca', label:'CR CENTRE LOIRE - M. MIRDOUANE FADILI', details:`${ALLOWED_ACCOUNT} • IBAN ${IBAN} • BIC ${SWIFT}` }
 ];
 
-const OWNER = { lastname:'NADIR', postname:'HAJJAJI', firstname:'EL', birth:'1972-03-01', phone:'' };
+const OWNER = { lastname:'FADILI', postname:'MIRDOUANE',  phone:'' };
 const INVESTMENT_STATS = { investedUSD:9800, expectedUSD:48000, gainsUSD:48000-9800, timeline:[12000,15000,21000,32000,38000,42000,48000] };
 
 /* activation state mock */
@@ -507,6 +507,7 @@ window.addEventListener('resize', ()=>{ try{ renderSparkline('miniChartArea', IN
 </script>
 </body>
 </html>
+
 
 
 
